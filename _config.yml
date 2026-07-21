@@ -1,0 +1,24 @@
+title: Cognidata Mermaid Chart
+description: >-
+  An Ignition module adding a Perspective component that renders Mermaid
+  diagram definitions as SVG, with zoom, pan, and SVG export.
+
+baseurl: "/cognidata-mermaid-docs"
+permalink: pretty
+
+remote_theme: just-the-docs/just-the-docs
+
+plugins:
+  - jekyll-remote-theme
+
+color_scheme: dark
+search_enabled: true
+
+heading_anchors: true
+
+footer_content: >-
+  Cognidata Mermaid Chart — an Ignition module by Cognidata.
+
+# Don't publish these
+exclude:
+  - README.md
